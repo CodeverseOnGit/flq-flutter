@@ -1,0 +1,44 @@
+name: family_legacy_quest
+description: A warm family storytelling and memory preservation app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # State Management
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # UI
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  timeago: ^3.6.1
+  intl: ^0.19.0
+  flutter_svg: ^2.0.9
+
+  # Utils
+  uuid: ^4.3.3
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
